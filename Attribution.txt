@@ -65,7 +65,7 @@ github.com/go-logfmt/logfmt (MIT)
 https://github.com/go-logfmt/logfmt/blob/v0.5.1/LICENSE
 
 github.com/go-logr/logr (Apache-2.0)
-https://github.com/go-logr/logr/blob/v1.4.3/LICENSE
+https://github.com/go-logr/logr/blob/v1.4.4/LICENSE
 
 github.com/go-logr/stdr (Apache-2.0)
 https://github.com/go-logr/stdr/blob/v1.2.2/LICENSE
@@ -161,7 +161,7 @@ github.com/google/uuid (BSD-3-Clause)
 https://github.com/google/uuid/blob/v1.6.0/LICENSE
 
 github.com/gopcua/opcua (MIT)
-https://github.com/gopcua/opcua/blob/v0.8.0/LICENSE
+https://github.com/gopcua/opcua/blob/v0.9.4/LICENSE
 
 github.com/gorilla/securecookie (BSD-3-Clause)
 https://github.com/gorilla/securecookie/blob/v1.1.2/LICENSE
@@ -188,7 +188,7 @@ github.com/klauspost/compress (BSD-3-Clause)
 https://github.com/klauspost/compress/blob/v1.20.3/LICENSE
 
 github.com/labstack/echo/v4 (MIT)
-https://github.com/labstack/echo/blob/v4.16.3/LICENSE
+https://github.com/labstack/echo/blob/v4.16.6/LICENSE
 
 github.com/labstack/gommon (MIT)
 https://github.com/labstack/gommon/blob/v0.5.0/LICENSE
@@ -347,49 +347,55 @@ go.mozilla.org/pkcs7 (MIT)
 https://github.com/mozilla-services/pkcs7/blob/v0.9.0/LICENSE
 
 go.opentelemetry.io/auto/sdk (Apache-2.0)
-https://github.com/open-telemetry/opentelemetry-go-instrumentation/blob/sdk/v1.2.1/sdk/LICENSE
+https://github.com/open-telemetry/opentelemetry-go-instrumentation/blob/sdk/v1.2.2/sdk/LICENSE
 
 go.opentelemetry.io/otel (Apache-2.0)
-https://github.com/open-telemetry/opentelemetry-go/blob/v1.44.0/LICENSE
+https://github.com/open-telemetry/opentelemetry-go/blob/v1.48.0/LICENSE
 
 go.opentelemetry.io/otel (BSD-3-Clause)
-https://github.com/open-telemetry/opentelemetry-go/blob/v1.44.0/LICENSE
+https://github.com/open-telemetry/opentelemetry-go/blob/v1.48.0/LICENSE
+
+go.opentelemetry.io/otel/log (Apache-2.0)
+https://github.com/open-telemetry/opentelemetry-go/blob/log/v1.48.0/log/LICENSE
+
+go.opentelemetry.io/otel/log (BSD-3-Clause)
+https://github.com/open-telemetry/opentelemetry-go/blob/log/v1.48.0/log/LICENSE
 
 go.opentelemetry.io/otel/metric (Apache-2.0)
-https://github.com/open-telemetry/opentelemetry-go/blob/metric/v1.44.0/metric/LICENSE
+https://github.com/open-telemetry/opentelemetry-go/blob/metric/v1.48.0/metric/LICENSE
 
 go.opentelemetry.io/otel/metric (BSD-3-Clause)
-https://github.com/open-telemetry/opentelemetry-go/blob/metric/v1.44.0/metric/LICENSE
+https://github.com/open-telemetry/opentelemetry-go/blob/metric/v1.48.0/metric/LICENSE
 
 go.opentelemetry.io/otel/trace (Apache-2.0)
-https://github.com/open-telemetry/opentelemetry-go/blob/trace/v1.44.0/trace/LICENSE
+https://github.com/open-telemetry/opentelemetry-go/blob/trace/v1.48.0/trace/LICENSE
 
 go.opentelemetry.io/otel/trace (BSD-3-Clause)
-https://github.com/open-telemetry/opentelemetry-go/blob/trace/v1.44.0/trace/LICENSE
+https://github.com/open-telemetry/opentelemetry-go/blob/trace/v1.48.0/trace/LICENSE
 
 go.yaml.in/yaml/v3 (MIT)
-https://github.com/yaml/go-yaml/blob/v3.0.5/LICENSE
+https://github.com/yaml/go-yaml/blob/v3.0.6/LICENSE
 
 golang.org/x/crypto (BSD-3-Clause)
-https://cs.opensource.google/go/x/crypto/+/v0.58.0:LICENSE
+https://cs.opensource.google/go/x/crypto/+/v0.60.0:LICENSE
 
 golang.org/x/net (BSD-3-Clause)
-https://cs.opensource.google/go/x/net/+/v0.60.0:LICENSE
+https://cs.opensource.google/go/x/net/+/v0.63.0:LICENSE
 
 golang.org/x/oauth2 (BSD-3-Clause)
 https://cs.opensource.google/go/x/oauth2/+/v0.36.0:LICENSE
 
 golang.org/x/sync (BSD-3-Clause)
-https://cs.opensource.google/go/x/sync/+/v0.24.0:LICENSE
+https://cs.opensource.google/go/x/sync/+/v0.25.0:LICENSE
 
 golang.org/x/sys (BSD-3-Clause)
-https://cs.opensource.google/go/x/sys/+/v0.49.0:LICENSE
+https://cs.opensource.google/go/x/sys/+/v0.50.0:LICENSE
 
 golang.org/x/term (BSD-3-Clause)
-https://cs.opensource.google/go/x/term/+/v0.47.0:LICENSE
+https://cs.opensource.google/go/x/term/+/v0.48.0:LICENSE
 
 golang.org/x/text (BSD-3-Clause)
-https://cs.opensource.google/go/x/text/+/v0.43.0:LICENSE
+https://cs.opensource.google/go/x/text/+/v0.44.0:LICENSE
 
 google.golang.org/genproto/googleapis/rpc/status (Apache-2.0)
 https://github.com/googleapis/go-genproto/blob/3dc84a4a5aaa/googleapis/rpc/LICENSE
