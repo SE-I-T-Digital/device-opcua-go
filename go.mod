@@ -6,7 +6,7 @@ require (
 	github.com/edgexfoundry/device-sdk-go/v4 v4.0.2
 	github.com/edgexfoundry/go-mod-core-contracts/v4 v4.0.3
 	github.com/go-playground/validator/v10 v10.30.6
-	github.com/gopcua/opcua v0.9.4
+	github.com/gopcua/opcua v0.9.5
 	github.com/labstack/echo/v4 v4.16.6
 	github.com/spf13/cast v1.10.0
 	github.com/stretchr/testify v1.12.1

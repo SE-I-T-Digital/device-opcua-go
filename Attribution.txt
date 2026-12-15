@@ -161,7 +161,7 @@ github.com/google/uuid (BSD-3-Clause)
 https://github.com/google/uuid/blob/v1.6.0/LICENSE
 
 github.com/gopcua/opcua (MIT)
-https://github.com/gopcua/opcua/blob/v0.9.4/LICENSE
+https://github.com/gopcua/opcua/blob/v0.9.5/LICENSE
 
 github.com/gorilla/securecookie (BSD-3-Clause)
 https://github.com/gorilla/securecookie/blob/v1.1.2/LICENSE
